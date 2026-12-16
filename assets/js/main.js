@@ -38,13 +38,3 @@
   }
 })();
 
-// Photos are CSS backgrounds; hide the "[ photo ]" placeholder once the file loads.
-(function () {
-  document.querySelectorAll('.photo').forEach(function (el) {
-    var m = /url\(['"]?([^'")]+)['"]?\)/.exec(el.getAttribute('style') || '');
-    if (!m) return;
-    var img = new Image();
-    img.onload = function () { el.classList.add('loaded'); };
-    img.src = m[1];
-  });
-})();

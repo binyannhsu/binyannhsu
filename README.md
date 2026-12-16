@@ -22,7 +22,8 @@ Shared styles are in `assets/css/style.css`, the menu and publication search in 
 - **Add a news item:** in `index.html`, copy a `<li>` inside `<ul class="timeline">` and put it at the top. Add `class="highlight"` for an amber dot.
 - **Add a paper:** in `publications.html`, copy a `<li class="pub">` block into the right year (add a new `<h2 class="pub-year">` + `<ol class="pubs">` for a new year). Wrap your own name in `<b>…</b>`.
 - **Add a person:** in `people.html`, copy a `<div class="person">` block. To use a photo instead of the initial, put it in `assets/img/people/` and write `<span class="avatar" style="background-image:url('assets/img/people/name.jpg')"></span>`.
-- **Photos:** large photos are referenced from `assets/img/` (`stora-karlso-2017.jpg`, `ruissalo-2018.jpg`, `ranua-2019.jpg`, `lishan-2024.jpg`, `bin-yan-hsu.jpg`). Until a file exists, a green gradient is shown in its place.
+- **Photos:** all images from the old Weebly site are in `assets/img/photos/` (page banners and captioned photos) and `assets/img/logos/` (institution, funder and conference logos). The lab logo is `assets/img/logo.png`. Files such as PDFs live in `assets/files/`.
+- **Swap a banner:** replace the file in `assets/img/photos/` with one of the same name, or change the `background-image:url(...)` in the page.
 - **Header and footer** are repeated in each page; change all five files when you edit them.
 
 ## Publishing with GitHub Pages
